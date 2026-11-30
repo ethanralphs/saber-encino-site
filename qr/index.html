@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Check-In QR Codes | Encino Men's Haircuts</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+  :root { --ink:#141210; --muted:#6b645c; }
+  body { font-family: Barlow, system-ui, sans-serif; color:var(--ink); background:#fff;
+         margin:0; padding:32px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  p.sub { color:var(--muted); margin:0 0 28px; font-size:14px; }
+  .sheet { display:flex; flex-wrap:wrap; gap:28px; }
+  .card { border:1px solid #e3ded7; border-radius:10px; padding:20px; width:300px;
+           text-align:center; page-break-inside:avoid; }
+  .card h2 { font-size:15px; margin:0 0 12px; text-transform:uppercase; letter-spacing:.06em; }
+  .qr { display:flex; justify-content:center; margin-bottom:12px; }
+  .card .cap { font-size:13px; font-weight:600; margin:0 0 6px; }
+  .card code { font-size:10px; color:var(--muted); word-break:break-all; display:block; }
+  @media print { body { padding:0; } .noprint { display:none; } }
+</style></head>
+<body>
+<h1>Encino Men's Haircuts — check-in QR codes</h1>
+<p class="sub">Scan goes to /no-wait/, which records the source in GA4 and then hands off to check-in.
+Print this page. Each code is tagged differently so you can tell them apart.</p>
+<div class="sheet">
+  <div class="card">
+    <h2>Front desk</h2>
+    <div class="qr" data-qr="https://encinomenshaircuts.com/no-wait/?utm_source=qr&utm_medium=print&utm_campaign=front_desk"></div>
+    <p class="cap">Skip the wait next time. Scan to check in.</p>
+    <code>https://encinomenshaircuts.com/no-wait/?utm_source=qr&utm_medium=print&utm_campaign=front_desk</code>
+  </div>
+  <div class="card">
+    <h2>Buddy Card</h2>
+    <div class="qr" data-qr="https://encinomenshaircuts.com/no-wait/?utm_source=qr&utm_medium=print&utm_campaign=buddy_card"></div>
+    <p class="cap">Bring a buddy. Scan to check in online.</p>
+    <code>https://encinomenshaircuts.com/no-wait/?utm_source=qr&utm_medium=print&utm_campaign=buddy_card</code>
+  </div></div>
+<script>
+  document.querySelectorAll('[data-qr]').forEach(function (el) {
+    new QRCode(el, { text: el.getAttribute('data-qr'), width: 200, height: 200,
+                      colorDark: '#141210', colorLight: '#ffffff' });
+  });
+</script>
+</body></html>
